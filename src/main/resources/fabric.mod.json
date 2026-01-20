@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "pause-menu-pranking",
+	"version": "${version}",
+	"name": "PMP",
+	"description": "It's the mod that adds a menu that lets you do that thing where you..!                                                                                                                                          that was filler text. pause menu pranking!! this mod lets you randomize the send feedback and report bugs buttons!! very janky. sorry!!!!!!!!",
+	"authors": [
+		"owenxm"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/"
+	},
+	"license": "MIT",
+	"icon": "assets/pause-menu-pranking/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"com.owenxm.pausemenupranking.Pausemenupranking"
+		],
+		"modmenu": [
+			"com.owenxm.pausemenupranking.config.ModMenuEntry"
+		]
+	},
+	"mixins": [
+		"pause-menu-pranking.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
