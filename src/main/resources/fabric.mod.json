@@ -8,7 +8,9 @@
 		"owenxm"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/"
+		"issues": "https://github.com/owenxm/pause-menu-pranking-1.21.11/issues",
+		"sources": "https://github.com/owenxm/pause-menu-pranking-1.21.11",
+		"homepage": "https://modrinth.com/mod/pause-menu-pranking"
 	},
 	"license": "MIT",
 	"icon": "assets/pause-menu-pranking/icon.png",
